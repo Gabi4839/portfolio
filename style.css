@@ -1,0 +1,47 @@
+.start{
+    font-size: 30px;
+font-family: 'Franklin Gothic Medium';
+margin-left: 50px;
+margin-top: 7  ;
+text-decoration:none;
+    color:black;
+}
+nav{
+display: flex;
+}
+
+.sobremim{
+    font-size: 30px;
+font-family: 'Franklin Gothic Medium';
+margin-left: 200px;
+margin-top: 7  ;
+ text-decoration:none;
+    color:black;
+}
+
+
+.meusprojetos{
+    font-size: 30px;
+font-family: 'Franklin Gothic Medium';
+margin-left: 250px;
+margin-top: 7  ;
+ text-decoration:none;
+    color:black;
+}
+
+
+.contato{
+    font-size: 30px;
+font-family: 'Franklin Gothic Medium';
+margin-left: 300px;
+margin-top: 7  ;
+ text-decoration:none;
+    color:black;
+}
+
+
+
+
+
+
+
